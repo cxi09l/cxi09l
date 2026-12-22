@@ -7,6 +7,7 @@ I contribute to open-source projects across accessibility, Arabic localization, 
 - [VizModules](https://github.com/j-andrews7/VizModules/pull/464): Fixed Reset behavior so three chart modules return to their startup defaults.
 - [Presettle](https://github.com/fonaziero/presettle/pull/9): Made the review table and its column headers easier for screen readers to identify.
 - [Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/983): Translated a chapter of the contributor guide into Arabic.
+- [Boost.Graph](https://github.com/boostorg/graph/pull/712): Replaced edge-iteration macros with range-for loops in the subgraph test, without changing its assertions.
 
 ## Recent work
 
