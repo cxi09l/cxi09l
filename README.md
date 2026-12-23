@@ -1,20 +1,46 @@
-![cxi09l: Open source / Arabic tools](./profile-banner.png)
+<p align="center">
+  <img src="./profile-cover.svg" alt="cxi09l. Open source and Arabic tools." width="960">
+</p>
 
-I contribute focused fixes to open source and build small browser tools for Arabic text and video. I look for changes a maintainer can check quickly: a clear reproduction, a small patch, and a test that catches the bug.
+I fix bugs in open source and build browser tools for Arabic captions and mixed-direction text. My starting point is usually the same: **make the failure easy to see and repeat.**
 
-## Selected merged contributions
+[Tool demos](#tool-demos) · [Merged contributions](#merged-contributions)
 
-- [WordPress Studio #7057](https://github.com/Automattic/studio/pull/7057): Fixed database imports that left links pointing at the original site when the `home` and `siteurl` settings differed.
-- [Presettle #9](https://github.com/fonaziero/presettle/pull/9): Gave the review table an accessible name and made its column headers easier for screen readers to identify without changing the visible layout.
-- [slime-RPG #133](https://github.com/BGLuis/slime-RPG/pull/133): Made filename translation report a failure instead of silently treating unchanged filenames as successful translations when the provider failed.
-- [obsidian-wiki #420](https://github.com/Ar9av/obsidian-wiki/pull/420): Kept the viewer status check working when older index entries recorded a count but did not include file paths.
+## Tool demos
 
-[Browse my merged pull requests on GitHub](https://github.com/search?q=is%3Apr+author%3Acxi09l+is%3Amerged+-user%3Acxi09l&type=pullrequests)
+<table width="100%">
+  <tbody>
+    <tr>
+      <td>
+        <h3>Arabic Subtitle Safe-Area Preview</h3>
+        <a href="https://cxi09l.github.io/arabic-subtitle-safe-area/"><img src="./tool-caption-frame.svg" width="100%" alt="Live sample showing an Arabic caption crossing the bottom guide of a vertical video, with the flagged cues alongside it."></a>
+        <p>Check where Arabic captions land in a vertical video and flag cues that cross your placement guides. The video and captions stay in your browser.</p>
+        <p><a href="https://cxi09l.github.io/arabic-subtitle-safe-area/"><strong>Open the demo ↗</strong></a> · <a href="https://github.com/cxi09l/arabic-subtitle-safe-area">Source code</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <h3>Bidi Repro Cards</h3>
+        <a href="https://cxi09l.github.io/bidi-repro-cards/"><img src="./tool-bidi-frame.svg" width="100%" alt="Live workbench comparing a mixed Arabic and English line with its rendered browser reference and direction controls."></a>
+        <p>Compare how a mixed-direction line renders, inspect its exact UTF-8 bytes, and export a fixture and Markdown for a bug report.</p>
+        <p><a href="https://cxi09l.github.io/bidi-repro-cards/"><strong>Open the demo ↗</strong></a> · <a href="https://github.com/cxi09l/bidi-repro-cards">Source code</a></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-## Tools I build
+## Merged contributions
 
-**[Arabic Subtitle Safe-Area Preview](https://github.com/cxi09l/arabic-subtitle-safe-area)** · [try it](https://cxi09l.github.io/arabic-subtitle-safe-area/)  
-Preview Arabic captions in 9:16 video and flag cues outside your placement guides. Video and captions stay in the browser.
+**WordPress Studio** · [Import URL rewriting ↗](https://github.com/Automattic/studio/pull/7057)  
+Fixed database imports that rewrote `siteurl` but left `home` pointing to the original site when the two settings differed.
 
-**[Bidi Repro Cards](https://github.com/cxi09l/bidi-repro-cards)**  
-Inspect the exact bytes and rendering of mixed-direction text, then export evidence a maintainer can use to reproduce the bug.
+**Presettle** · [Accessible review tables ↗](https://github.com/fonaziero/presettle/pull/9)  
+Added a name and explicit column headers for screen readers without changing the visible layout.
+
+**slime-RPG** · [Filename translation failures ↗](https://github.com/BGLuis/slime-RPG/pull/133)  
+Made the command report a provider failure instead of counting unchanged filenames as successful translations.
+
+**obsidian-wiki** · [Viewer status with older indexes ↗](https://github.com/Ar9av/obsidian-wiki/pull/420)  
+Kept the status check working for older index entries that recorded a count without storing file paths.
+
+[Browse merged pull requests ↗](https://github.com/search?q=is%3Apr+author%3Acxi09l+is%3Amerged+-user%3Acxi09l&type=pullrequests)
