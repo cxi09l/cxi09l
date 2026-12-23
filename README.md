@@ -1,15 +1,17 @@
 # cxi09l
 
-I contribute to open-source projects across accessibility, Arabic localization, and developer tooling. I like fixes that are easy to verify: a small reproduction, a focused change, and a clear way to check the result.
+I contribute focused fixes to open source and build small browser tools for Arabic text and video. I look for changes a maintainer can check quickly: a clear reproduction, a small patch, and a test that catches the bug.
 
-## Merged contributions
+## Selected merged contributions
 
-- [VizModules](https://github.com/j-andrews7/VizModules/pull/464): Fixed Reset behavior so three chart modules return to their startup defaults.
-- [Presettle](https://github.com/fonaziero/presettle/pull/9): Made the review table and its column headers easier for screen readers to identify.
-- [Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/983): Translated a chapter of the contributor guide into Arabic.
-- [Boost.Graph](https://github.com/boostorg/graph/pull/712): Replaced edge-iteration macros with range-for loops in the subgraph test, without changing its assertions.
+- [WordPress Studio #7057](https://github.com/Automattic/studio/pull/7057): Fixed database imports that left links pointing at the original site when the `home` and `siteurl` settings differed.
+- [Presettle #9](https://github.com/fonaziero/presettle/pull/9): Gave the review table an accessible name and made its column headers easier for screen readers to identify without changing the visible layout.
+- [slime-RPG #133](https://github.com/BGLuis/slime-RPG/pull/133): Made filename translation report a failure instead of silently treating unchanged filenames as successful translations when the provider failed.
+- [obsidian-wiki #420](https://github.com/Ar9av/obsidian-wiki/pull/420): Kept the viewer status check working when older index entries recorded a count but did not include file paths.
 
-## Recent work
+## Tools I build
 
-- [Apache ECharts](https://github.com/apache/echarts-handbook/pull/218): Proposed an update to the English and Chinese upgrade guides after testing when SVG rendering stopped using the `progressive` setting.
-- [Glow](https://github.com/charmbracelet/glow/pull/923#issuecomment-7929536147): Reproduced Arabic text being reordered twice in two terminal emulators and shared a minimal case with the maintainers.
+- [Arabic Subtitle Safe-Area Preview](https://github.com/cxi09l/arabic-subtitle-safe-area) ([try it](https://cxi09l.github.io/arabic-subtitle-safe-area/)): Preview Arabic captions in 9:16 video and flag cues outside your placement guides. Video and captions stay in the browser.
+- [Bidi Repro Cards](https://github.com/cxi09l/bidi-repro-cards): Inspect the exact bytes and rendering of mixed-direction text, then export evidence a maintainer can use to reproduce the bug.
+
+[Browse my merged pull requests on GitHub](https://github.com/search?q=is%3Apr+author%3Acxi09l+is%3Amerged+-user%3Acxi09l&type=pullrequests)
