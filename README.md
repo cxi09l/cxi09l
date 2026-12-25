@@ -6,7 +6,7 @@
 
 I fix open-source bugs and build browser tools for Arabic captions and mixed-direction text. I start by making the bug easy to reproduce.
 
-**64 merged pull requests across 45 repositories outside my account** · [GitHub activity](https://github.com/search?q=is%3Apr+author%3Acxi09l+is%3Amerged+-user%3Acxi09l&type=pullrequests) · December 2026
+**64 merged pull requests across 45 repositories outside my account** · [GitHub activity](https://github.com/search?q=is%3Apr+author%3Acxi09l+is%3Amerged+-user%3Acxi09l&type=pullrequests)
 
 [Selected contributions](#selected-contributions) · [Tool demos](#tool-demos)
 
