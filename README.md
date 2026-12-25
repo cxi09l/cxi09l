@@ -2,9 +2,21 @@
   <img src="./profile-cover.svg" alt="cxi09l. Open source and Arabic tools." width="960">
 </p>
 
-I fix bugs in open source and build browser tools for Arabic captions and mixed-direction text. My starting point is usually the same: **make the failure easy to see and repeat.**
+# Adnan Ibrahim · `cxi09l`
 
-[Tool demos](#tool-demos) · [Merged contributions](#merged-contributions)
+I fix open-source bugs and build browser tools for Arabic captions and mixed-direction text. I start by making the bug easy to reproduce.
+
+**64 merged pull requests across 45 repositories outside my account** · [GitHub activity](https://github.com/search?q=is%3Apr+author%3Acxi09l+is%3Amerged+-user%3Acxi09l&type=pullrequests) · December 2026
+
+[Selected contributions](#selected-contributions) · [Tool demos](#tool-demos)
+
+## Selected contributions
+
+- **ImageMagick** · [APNG frame timing](https://github.com/ImageMagick/ImageMagick/pull/9227). Preserved each frame's delay when exporting animations with variable timing.
+- **WordPress Studio** · [Database import URLs](https://github.com/Automattic/studio/pull/7057). Fixed imports that left `home` pointing at the original site when it differed from `siteurl`.
+- **Pygments** · [RTF syntax highlighting](https://github.com/pygments/pygments/pull/3663). Restored the default style fallback so unstyled LilyPond tokens no longer crashed the formatter.
+- **Boost.Graph** · [Subgraph test cleanup](https://github.com/boostorg/graph/pull/712). Replaced edge-iteration macros with range-based loops without changing the test assertions.
+- **Tabler** · [Empty states in scrolling tables](https://github.com/tabler/tabler/pull/4044). Documented how to keep the empty message visible as a wide table scrolls.
 
 ## Tool demos
 
@@ -28,19 +40,3 @@ I fix bugs in open source and build browser tools for Arabic captions and mixed-
     </tr>
   </tbody>
 </table>
-
-## Merged contributions
-
-**WordPress Studio** · [Import URL rewriting ↗](https://github.com/Automattic/studio/pull/7057)  
-Fixed database imports that rewrote `siteurl` but left `home` pointing to the original site when the two settings differed.
-
-**Presettle** · [Accessible review tables ↗](https://github.com/fonaziero/presettle/pull/9)  
-Added a name and explicit column headers for screen readers without changing the visible layout.
-
-**slime-RPG** · [Filename translation failures ↗](https://github.com/BGLuis/slime-RPG/pull/133)  
-Made the command report a provider failure instead of counting unchanged filenames as successful translations.
-
-**obsidian-wiki** · [Viewer status with older indexes ↗](https://github.com/Ar9av/obsidian-wiki/pull/420)  
-Kept the status check working for older index entries that recorded a count without storing file paths.
-
-[Browse merged pull requests ↗](https://github.com/search?q=is%3Apr+author%3Acxi09l+is%3Amerged+-user%3Acxi09l&type=pullrequests)
